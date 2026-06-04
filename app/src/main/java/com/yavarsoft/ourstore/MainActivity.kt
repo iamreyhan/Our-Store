@@ -4,9 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-
 import androidx.compose.material3.Icon
-
 import androidx.compose.material3.Text
 import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteScaffold
 import androidx.compose.runtime.Composable
@@ -16,12 +14,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import com.yavarsoft.ourstore.util.AppDestinations
-
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.tooling.preview.PreviewScreenSizes
-import com.yavarsoft.ourstore.ui.screens.CheckoutDestination
-import com.yavarsoft.ourstore.ui.screens.HomeDestination
-import com.yavarsoft.ourstore.ui.screens.ProfileDestination
+import com.yavarsoft.ourstore.ui.screens.CheckoutScreen
+import com.yavarsoft.ourstore.ui.screens.HomeScreen
+import com.yavarsoft.ourstore.ui.screens.ProfileScreen
 import com.yavarsoft.ourstore.ui.theme.OurStoreTheme
 
 class MainActivity : ComponentActivity() {
@@ -59,9 +56,9 @@ fun OurStoreApp() {
         }
     ) {
         when (currentDestination) {
-            AppDestinations.HOME -> HomeDestination()
-            AppDestinations.CHECKOUT -> CheckoutDestination()
-            AppDestinations.PROFILE -> ProfileDestination()
+            AppDestinations.HOME -> HomeScreen()
+            AppDestinations.CHECKOUT -> CheckoutScreen()
+            AppDestinations.PROFILE -> ProfileScreen()
         }
     }
 }

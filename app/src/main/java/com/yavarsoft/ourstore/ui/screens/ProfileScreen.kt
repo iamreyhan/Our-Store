@@ -8,7 +8,7 @@ import androidx.compose.ui.Modifier
 import com.yavarsoft.ourstore.Greeting
 
 @Composable
-fun ProfileDestination(){
+fun ProfileScreen(){
     Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
         Greeting(
             name = "Profile",

@@ -8,12 +8,13 @@ import androidx.compose.ui.Modifier
 import com.yavarsoft.ourstore.Greeting
 
 @Composable
-fun CheckoutDestination(){
+fun HomeScreen(){
     Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
         Greeting(
-            name = "Checkout",
+            name = "Home",
             modifier = Modifier.padding(innerPadding)
         )
     }
+
 
 }
